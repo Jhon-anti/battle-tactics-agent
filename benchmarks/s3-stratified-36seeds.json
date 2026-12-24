@@ -1,0 +1,168 @@
+{
+  "controller": "./andes-vector.js",
+  "rules": "s3.0.1",
+  "seeds": 36,
+  "family_seeds": {
+    "nature": 20,
+    "city": 10,
+    "bridge": 6
+  },
+  "games_per_opponent": 72,
+  "total_games": 360,
+  "opponents": {
+    "house-starter": {
+      "wins": 70,
+      "losses": 2,
+      "draws": 0,
+      "win_pct": 97.2,
+      "pts_pct": 97.2,
+      "exceptions": 0,
+      "refused": 0,
+      "dmg_dealt": 0,
+      "dmg_taken": 0,
+      "by_family": {
+        "nature": {
+          "w": 39,
+          "l": 1,
+          "d": 0
+        },
+        "city": {
+          "w": 19,
+          "l": 1,
+          "d": 0
+        },
+        "bridge": {
+          "w": 12,
+          "l": 0,
+          "d": 0
+        }
+      }
+    },
+    "brawler": {
+      "wins": 70,
+      "losses": 2,
+      "draws": 0,
+      "win_pct": 97.2,
+      "pts_pct": 97.2,
+      "exceptions": 0,
+      "refused": 0,
+      "dmg_dealt": 0,
+      "dmg_taken": 0,
+      "by_family": {
+        "nature": {
+          "w": 40,
+          "l": 0,
+          "d": 0
+        },
+        "city": {
+          "w": 18,
+          "l": 2,
+          "d": 0
+        },
+        "bridge": {
+          "w": 12,
+          "l": 0,
+          "d": 0
+        }
+      }
+    },
+    "holder": {
+      "wins": 64,
+      "losses": 8,
+      "draws": 0,
+      "win_pct": 88.9,
+      "pts_pct": 88.9,
+      "exceptions": 0,
+      "refused": 0,
+      "dmg_dealt": 0,
+      "dmg_taken": 0,
+      "by_family": {
+        "nature": {
+          "w": 39,
+          "l": 1,
+          "d": 0
+        },
+        "city": {
+          "w": 13,
+          "l": 7,
+          "d": 0
+        },
+        "bridge": {
+          "w": 12,
+          "l": 0,
+          "d": 0
+        }
+      }
+    },
+    "hunter": {
+      "wins": 69,
+      "losses": 3,
+      "draws": 0,
+      "win_pct": 95.8,
+      "pts_pct": 95.8,
+      "exceptions": 0,
+      "refused": 0,
+      "dmg_dealt": 0,
+      "dmg_taken": 0,
+      "by_family": {
+        "nature": {
+          "w": 37,
+          "l": 3,
+          "d": 0
+        },
+        "city": {
+          "w": 20,
+          "l": 0,
+          "d": 0
+        },
+        "bridge": {
+          "w": 12,
+          "l": 0,
+          "d": 0
+        }
+      }
+    },
+    "random": {
+      "wins": 70,
+      "losses": 2,
+      "draws": 0,
+      "win_pct": 97.2,
+      "pts_pct": 97.2,
+      "exceptions": 0,
+      "refused": 0,
+      "dmg_dealt": 0,
+      "dmg_taken": 0,
+      "by_family": {
+        "nature": {
+          "w": 38,
+          "l": 2,
+          "d": 0
+        },
+        "city": {
+          "w": 20,
+          "l": 0,
+          "d": 0
+        },
+        "bridge": {
+          "w": 12,
+          "l": 0,
+          "d": 0
+        }
+      }
+    }
+  },
+  "timing_ms": {
+    "hello_p50": 13.17,
+    "hello_p99": 22.21,
+    "hello_max": 28.23,
+    "tick_p50": 0.044,
+    "tick_p99": 0.283,
+    "tick_max": 14.639
+  },
+  "overall": {
+    "wins": 343,
+    "losses": 17,
+    "draws": 0,
+    "win_pct": 95.3
+  }
+}

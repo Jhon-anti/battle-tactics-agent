@@ -1,0 +1,12 @@
+{
+  "name": "battle-tactics-agent",
+  "version": "1.0.0",
+  "description": "Andes Vector: deterministic tactical squad-control agent for battle.training (Season 3 Combined Arms) with flow-field pathfinding, tile-exact LOS, focus fire, and MCP client integration.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "bench": "node scripts/benchmark.mjs",
+    "mcp:ladders": "node mcp/battle-mcp-client.mjs list_ladders",
+    "mcp:tools": "node mcp/battle-mcp-client.mjs tools/list"
+  }
+}
